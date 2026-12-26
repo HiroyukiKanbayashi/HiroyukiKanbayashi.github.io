@@ -1,51 +1,86 @@
 {
-  "syncedAt": "2026-12-26T00:00:00.000Z",
-  "isSample": true,
+  "syncedAt": "2026-12-26T13:59:37.370Z",
+  "isSample": false,
   "apps": [
     {
-      "id": "sample-task-board",
-      "title": "Sample: シンプルタスクボード",
-      "description": "ローカルストレージで動作する軽量なカンバン風タスク管理アプリのサンプルです。GitHubで portal-app トピックを付けたリポジトリを同期すると差し替わります。",
-      "category": "ツール",
-      "tags": ["TypeScript", "Vite", "LocalStorage"],
+      "id": "nba-mlb-pulse",
+      "title": "NBA / MLB Pulse",
+      "description": "NBA・MLBの最新ニュースと選手スタッツをまとめてチェックできる日英対応スポーツ情報サイト。",
+      "category": "スポーツ",
+      "tags": [
+        "NBA",
+        "MLB",
+        "日英対応",
+        "ニュース"
+      ],
       "language": "TypeScript",
-      "demoUrl": "https://hiroyukikanbayashi.github.io/",
-      "repoUrl": "https://github.com/HiroyukiKanbayashi",
+      "demoUrl": "https://nba-mlb-pulse.nc-portal-jp.workers.dev",
+      "repoUrl": "",
       "thumbnail": "",
       "featured": true,
       "order": 1,
-      "updatedAt": "2026-12-20T09:00:00.000Z",
-      "source": "github"
+      "updatedAt": "2026-12-26T13:49:10Z",
+      "source": "manual"
     },
     {
-      "id": "sample-markdown-preview",
-      "title": "Sample: Markdown リアルタイムプレビュー",
-      "description": "ブラウザだけで完結するMarkdownエディタ＆プレビューアのサンプルです。data/overrides.json でサムネイル画像や日本語説明を追加できます。",
-      "category": "エディタ",
-      "tags": ["HTML", "CSS", "JavaScript"],
-      "language": "JavaScript",
-      "demoUrl": "https://hiroyukikanbayashi.github.io/",
-      "repoUrl": "https://github.com/HiroyukiKanbayashi",
-      "thumbnail": "",
-      "featured": false,
-      "order": 2,
-      "updatedAt": "2026-12-15T12:00:00.000Z",
-      "source": "github"
-    },
-    {
-      "id": "sample-pomodoro-timer",
-      "title": "Sample: 集中タイマー",
-      "description": "作業と休憩をリズムよく管理するミニマルなポモドーロタイマーのサンプルです。",
-      "category": "ライフスタイル",
-      "tags": ["React", "PWA"],
+      "id": "wbs-pilot",
+      "title": "WBS Pilot",
+      "description": "少人数チーム向けのAI支援つきWBS・ガントチャート プロジェクト管理ツール。",
+      "category": "ツール",
+      "tags": [
+        "WBS",
+        "ガントチャート",
+        "AI支援",
+        "PM"
+      ],
       "language": "TypeScript",
-      "demoUrl": "https://hiroyukikanbayashi.github.io/",
-      "repoUrl": "https://github.com/HiroyukiKanbayashi",
+      "demoUrl": "https://wbs-pilot.nc-portal-jp.workers.dev",
+      "repoUrl": "",
+      "thumbnail": "",
+      "featured": true,
+      "order": 2,
+      "updatedAt": "2026-12-20T06:43:51Z",
+      "source": "manual"
+    },
+    {
+      "id": "play-by-play",
+      "title": "Play-by-Play",
+      "description": "MLB・NBAの英語スポーツ実況でリスニング＆スピーキング力を鍛える英語学習アプリ。",
+      "category": "学習",
+      "tags": [
+        "英語学習",
+        "MLB",
+        "NBA",
+        "リスニング"
+      ],
+      "language": "TypeScript",
+      "demoUrl": "https://play-by-play.nc-portal-jp.workers.dev",
+      "repoUrl": "",
       "thumbnail": "",
       "featured": false,
       "order": 3,
-      "updatedAt": "2026-12-01T15:30:00.000Z",
-      "source": "github"
+      "updatedAt": "2026-12-20T01:42:07Z",
+      "source": "manual"
+    },
+    {
+      "id": "aws-cert-study",
+      "title": "AWS資格取得支援（SAA-C03）",
+      "description": "AWS Certified Solutions Architect - Associate（SAA-C03）の演習・解説で効率よく学べる資格対策サイト。",
+      "category": "学習",
+      "tags": [
+        "AWS",
+        "SAA-C03",
+        "資格対策",
+        "演習"
+      ],
+      "language": "TypeScript",
+      "demoUrl": "https://aws-cert-study.nc-portal-jp.workers.dev",
+      "repoUrl": "https://github.com/HiroyukiKanbayashi/aws-cert-study",
+      "thumbnail": "",
+      "featured": false,
+      "order": 4,
+      "updatedAt": "2026-12-20T01:42:16Z",
+      "source": "manual"
     }
   ]
 }

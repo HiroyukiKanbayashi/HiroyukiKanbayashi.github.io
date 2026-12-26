@@ -1,17 +1,66 @@
 {
-  "_comment": "リポジトリ名をキーにして、表示タイトル・説明文・画像・非表示設定などを上書きできます。",
-  "repos": {
-    "example-repo-name": {
-      "title": "カスタムタイトルの例",
-      "description": "日本語で詳しい紹介文を書けます。",
+  "_comment": "repos: portal-app トピック付きPublicリポジトリの上書き設定 / manualApps: Privateリポジトリや外部ホスティングアプリの手動登録",
+  "repos": {},
+  "manualApps": [
+    {
+      "id": "nba-mlb-pulse",
+      "title": "NBA / MLB Pulse",
+      "description": "NBA・MLBの最新ニュースと選手スタッツをまとめてチェックできる日英対応スポーツ情報サイト。",
+      "category": "スポーツ",
+      "tags": ["NBA", "MLB", "日英対応", "ニュース"],
+      "language": "TypeScript",
+      "demoUrl": "https://nba-mlb-pulse.nc-portal-jp.workers.dev",
+      "repoUrl": "",
+      "thumbnail": "",
+      "featured": true,
+      "order": 1,
+      "updatedAt": "2026-12-26T13:49:10Z",
+      "hidden": false
+    },
+    {
+      "id": "wbs-pilot",
+      "title": "WBS Pilot",
+      "description": "少人数チーム向けのAI支援つきWBS・ガントチャート プロジェクト管理ツール。",
       "category": "ツール",
-      "tags": ["TypeScript", "Canvas"],
-      "thumbnail": "./images/example.png",
-      "demoUrl": "https://hiroyukikanbayashi.github.io/example-repo-name/",
+      "tags": ["WBS", "ガントチャート", "AI支援", "PM"],
+      "language": "TypeScript",
+      "demoUrl": "https://wbs-pilot.nc-portal-jp.workers.dev",
+      "repoUrl": "",
+      "thumbnail": "",
+      "featured": true,
+      "order": 2,
+      "updatedAt": "2026-12-20T06:43:51Z",
+      "hidden": false
+    },
+    {
+      "id": "play-by-play",
+      "title": "Play-by-Play",
+      "description": "MLB・NBAの英語スポーツ実況でリスニング＆スピーキング力を鍛える英語学習アプリ。",
+      "category": "学習",
+      "tags": ["英語学習", "MLB", "NBA", "リスニング"],
+      "language": "TypeScript",
+      "demoUrl": "https://play-by-play.nc-portal-jp.workers.dev",
+      "repoUrl": "",
+      "thumbnail": "",
       "featured": false,
-      "order": 10,
+      "order": 3,
+      "updatedAt": "2026-12-20T01:42:07Z",
+      "hidden": false
+    },
+    {
+      "id": "aws-cert-study",
+      "title": "AWS資格取得支援（SAA-C03）",
+      "description": "AWS Certified Solutions Architect - Associate（SAA-C03）の演習・解説で効率よく学べる資格対策サイト。",
+      "category": "学習",
+      "tags": ["AWS", "SAA-C03", "資格対策", "演習"],
+      "language": "TypeScript",
+      "demoUrl": "https://aws-cert-study.nc-portal-jp.workers.dev",
+      "repoUrl": "https://github.com/HiroyukiKanbayashi/aws-cert-study",
+      "thumbnail": "",
+      "featured": false,
+      "order": 4,
+      "updatedAt": "2026-12-20T01:42:16Z",
       "hidden": false
     }
-  },
-  "manualApps": []
+  ]
 }
