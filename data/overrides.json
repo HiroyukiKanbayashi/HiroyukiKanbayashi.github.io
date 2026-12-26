@@ -1,0 +1,17 @@
+{
+  "_comment": "リポジトリ名をキーにして、表示タイトル・説明文・画像・非表示設定などを上書きできます。",
+  "repos": {
+    "example-repo-name": {
+      "title": "カスタムタイトルの例",
+      "description": "日本語で詳しい紹介文を書けます。",
+      "category": "ツール",
+      "tags": ["TypeScript", "Canvas"],
+      "thumbnail": "./images/example.png",
+      "demoUrl": "https://hiroyukikanbayashi.github.io/example-repo-name/",
+      "featured": false,
+      "order": 10,
+      "hidden": false
+    }
+  },
+  "manualApps": []
+}

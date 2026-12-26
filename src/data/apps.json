@@ -1,0 +1,51 @@
+{
+  "syncedAt": "2026-12-26T00:00:00.000Z",
+  "isSample": true,
+  "apps": [
+    {
+      "id": "sample-task-board",
+      "title": "Sample: シンプルタスクボード",
+      "description": "ローカルストレージで動作する軽量なカンバン風タスク管理アプリのサンプルです。GitHubで portal-app トピックを付けたリポジトリを同期すると差し替わります。",
+      "category": "ツール",
+      "tags": ["TypeScript", "Vite", "LocalStorage"],
+      "language": "TypeScript",
+      "demoUrl": "https://hiroyukikanbayashi.github.io/",
+      "repoUrl": "https://github.com/HiroyukiKanbayashi",
+      "thumbnail": "",
+      "featured": true,
+      "order": 1,
+      "updatedAt": "2026-12-20T09:00:00.000Z",
+      "source": "github"
+    },
+    {
+      "id": "sample-markdown-preview",
+      "title": "Sample: Markdown リアルタイムプレビュー",
+      "description": "ブラウザだけで完結するMarkdownエディタ＆プレビューアのサンプルです。data/overrides.json でサムネイル画像や日本語説明を追加できます。",
+      "category": "エディタ",
+      "tags": ["HTML", "CSS", "JavaScript"],
+      "language": "JavaScript",
+      "demoUrl": "https://hiroyukikanbayashi.github.io/",
+      "repoUrl": "https://github.com/HiroyukiKanbayashi",
+      "thumbnail": "",
+      "featured": false,
+      "order": 2,
+      "updatedAt": "2026-12-15T12:00:00.000Z",
+      "source": "github"
+    },
+    {
+      "id": "sample-pomodoro-timer",
+      "title": "Sample: 集中タイマー",
+      "description": "作業と休憩をリズムよく管理するミニマルなポモドーロタイマーのサンプルです。",
+      "category": "ライフスタイル",
+      "tags": ["React", "PWA"],
+      "language": "TypeScript",
+      "demoUrl": "https://hiroyukikanbayashi.github.io/",
+      "repoUrl": "https://github.com/HiroyukiKanbayashi",
+      "thumbnail": "",
+      "featured": false,
+      "order": 3,
+      "updatedAt": "2026-12-01T15:30:00.000Z",
+      "source": "github"
+    }
+  ]
+}
