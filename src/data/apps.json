@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-26T23:36:02.702Z",
+  "syncedAt": "2026-12-26T23:55:10.401Z",
   "isSample": false,
   "apps": [
     {
@@ -16,7 +16,7 @@
       "language": "TypeScript",
       "demoUrl": "https://anime-calendar.nc-portal-jp.workers.dev",
       "repoUrl": "",
-      "thumbnail": "",
+      "thumbnail": "./images/anime-calendar.png",
       "featured": true,
       "order": 1,
       "updatedAt": "2026-12-26T23:28:33Z",
