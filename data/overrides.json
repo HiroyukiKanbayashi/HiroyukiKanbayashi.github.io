@@ -3,6 +3,21 @@
   "repos": {},
   "manualApps": [
     {
+      "id": "anime-calendar",
+      "title": "アニメカレンダー",
+      "description": "番組表形式で本日のアニメ放送・ストリーミング配信日程をチェックできるアプリ。",
+      "category": "エンタメ",
+      "tags": ["アニメ", "番組表", "配信日程", "Cloudflare"],
+      "language": "TypeScript",
+      "demoUrl": "https://anime-calendar.nc-portal-jp.workers.dev",
+      "repoUrl": "",
+      "thumbnail": "",
+      "featured": true,
+      "order": 1,
+      "updatedAt": "2026-12-26T23:28:33Z",
+      "hidden": false
+    },
+    {
       "id": "nba-mlb-pulse",
       "title": "NBA / MLB Pulse",
       "description": "NBA・MLBの最新ニュースと選手スタッツをまとめてチェックできる日英対応スポーツ情報サイト。",
