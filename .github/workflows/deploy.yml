@@ -4,9 +4,6 @@ on:
   push:
     branches:
       - main
-  schedule:
-    # 毎日 09:00 JST (00:00 UTC) に最新リポジトリを同期して再デプロイ
-    - cron: '0 0 * * *'
   workflow_dispatch:
 
 permissions:
