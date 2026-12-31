@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-31T11:05:05.769Z",
+  "syncedAt": "2026-12-31T22:02:00.640Z",
   "isSample": false,
   "apps": [
     {
@@ -56,7 +56,7 @@
       "language": "TypeScript",
       "demoUrl": "https://nogizaka46-news.pages.dev",
       "repoUrl": "",
-      "thumbnail": "",
+      "thumbnail": "./images/sakamichi-matomecho.png",
       "featured": true,
       "order": 3,
       "updatedAt": "2026-12-31T10:57:13Z",
@@ -76,7 +76,7 @@
       "language": "TypeScript",
       "demoUrl": "https://news-checker.nc-portal-jp.workers.dev",
       "repoUrl": "",
-      "thumbnail": "",
+      "thumbnail": "./images/oshisoku.png",
       "featured": true,
       "order": 4,
       "updatedAt": "2026-12-31T10:50:55Z",
