@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-26T23:55:10.401Z",
+  "syncedAt": "2026-12-31T11:05:05.769Z",
   "isSample": false,
   "apps": [
     {
@@ -19,7 +19,7 @@
       "thumbnail": "./images/anime-calendar.png",
       "featured": true,
       "order": 1,
-      "updatedAt": "2026-12-26T23:28:33Z",
+      "updatedAt": "2026-12-28T12:31:40Z",
       "source": "manual"
     },
     {
@@ -38,13 +38,53 @@
       "repoUrl": "",
       "thumbnail": "./images/nba-mlb-pulse.png",
       "featured": true,
-      "order": 1,
-      "updatedAt": "2026-12-26T13:49:10Z",
+      "order": 2,
+      "updatedAt": "2026-12-30T11:50:37Z",
+      "source": "manual"
+    },
+    {
+      "id": "sakamichi-matomecho",
+      "title": "坂道まとめ帳",
+      "description": "坂道グループの最新ニュース・スケジュール・雑誌発売情報をまとめてチェックできるまとめサイト。",
+      "category": "エンタメ",
+      "tags": [
+        "坂道",
+        "ニュース",
+        "スケジュール",
+        "まとめ"
+      ],
+      "language": "TypeScript",
+      "demoUrl": "https://nogizaka46-news.pages.dev",
+      "repoUrl": "",
+      "thumbnail": "",
+      "featured": true,
+      "order": 3,
+      "updatedAt": "2026-12-31T10:57:13Z",
+      "source": "manual"
+    },
+    {
+      "id": "oshisoku",
+      "title": "推し速",
+      "description": "推しの最新ニュース・公式FC・YouTube・出演番組情報をまとめて追える速報レーダー。",
+      "category": "エンタメ",
+      "tags": [
+        "推し活",
+        "ニュース",
+        "YouTube",
+        "番組情報"
+      ],
+      "language": "TypeScript",
+      "demoUrl": "https://news-checker.nc-portal-jp.workers.dev",
+      "repoUrl": "",
+      "thumbnail": "",
+      "featured": true,
+      "order": 4,
+      "updatedAt": "2026-12-31T10:50:55Z",
       "source": "manual"
     },
     {
       "id": "wbs-pilot",
-      "title": "WBS Pilot",
+      "title": "ShipDeck",
       "description": "少人数チーム向けのAI支援つきWBS・ガントチャート プロジェクト管理ツール。",
       "category": "ツール",
       "tags": [
@@ -58,8 +98,8 @@
       "repoUrl": "",
       "thumbnail": "./images/wbs-pilot.png",
       "featured": true,
-      "order": 2,
-      "updatedAt": "2026-12-20T06:43:51Z",
+      "order": 5,
+      "updatedAt": "2026-12-31T11:00:54Z",
       "source": "manual"
     },
     {
@@ -78,8 +118,8 @@
       "repoUrl": "",
       "thumbnail": "./images/play-by-play.png",
       "featured": false,
-      "order": 3,
-      "updatedAt": "2026-12-20T01:42:07Z",
+      "order": 6,
+      "updatedAt": "2026-12-27T05:42:41Z",
       "source": "manual"
     },
     {
@@ -95,11 +135,11 @@
       ],
       "language": "TypeScript",
       "demoUrl": "https://aws-cert-study.nc-portal-jp.workers.dev",
-      "repoUrl": "https://github.com/HiroyukiKanbayashi/aws-cert-study",
+      "repoUrl": "",
       "thumbnail": "./images/aws-cert-study.png",
       "featured": false,
-      "order": 4,
-      "updatedAt": "2026-12-20T01:42:16Z",
+      "order": 7,
+      "updatedAt": "2026-12-27T05:42:46Z",
       "source": "manual"
     }
   ]
