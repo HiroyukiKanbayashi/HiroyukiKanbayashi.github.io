@@ -11,7 +11,7 @@
       "language": "TypeScript",
       "demoUrl": "https://workday-calendar.nc-portal-jp.workers.dev",
       "repoUrl": "",
-      "thumbnail": "",
+      "thumbnail": "./images/workday-calendar.png",
       "featured": true,
       "order": 1,
       "updatedAt": "2027-01-01T09:23:00Z",
