@@ -1,7 +1,27 @@
 {
-  "syncedAt": "2026-12-31T22:02:00.640Z",
+  "syncedAt": "2027-01-01T11:13:52.546Z",
   "isSample": false,
   "apps": [
+    {
+      "id": "workday-calendar",
+      "title": "稼働日カレンダー",
+      "description": "ドラッグ選択で稼働日数・工数（8h/日換算）・月跨ぎ比較をすぐ確認できるカレンダーアプリ。",
+      "category": "ツール",
+      "tags": [
+        "稼働日",
+        "カレンダー",
+        "工数計算",
+        "ビジネス"
+      ],
+      "language": "TypeScript",
+      "demoUrl": "https://workday-calendar.nc-portal-jp.workers.dev",
+      "repoUrl": "",
+      "thumbnail": "",
+      "featured": true,
+      "order": 1,
+      "updatedAt": "2027-01-01T09:23:00Z",
+      "source": "manual"
+    },
     {
       "id": "anime-calendar",
       "title": "アニメカレンダー",
